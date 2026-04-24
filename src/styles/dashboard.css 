@@ -1,0 +1,96 @@
+/* styles/dashboard.css */
+
+body {
+  font-family: Inter, sans-serif;
+  background: #f6f7fb;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 220px 280px 1fr 320px;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.logo {
+  color: #2bb3a3;
+}
+
+.sidebar nav span {
+  display: block;
+  margin: 10px 0;
+  color: #777;
+}
+
+.sidebar .active {
+  color: #2bb3a3;
+  font-weight: bold;
+}
+
+/* Patients */
+.patients-panel {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.patient-item {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.patient-item.active {
+  background: #e6f7f5;
+}
+
+/* Main */
+.main-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card {
+  background: #f3f0ff;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+/* Vitals */
+.vitals {
+  display: flex;
+  gap: 12px;
+}
+
+.vital-card {
+  flex: 1;
+  padding: 16px;
+  border-radius: 12px;
+  color: white;
+}
+
+.blue { background: #9cc9ff; }
+.pink { background: #ffb3c6; }
+.red { background: #ff8a8a; }
+
+/* Profile */
+.profile-panel {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.avatar {
+  width: 120px;
+  border-radius: 50%;
+}
