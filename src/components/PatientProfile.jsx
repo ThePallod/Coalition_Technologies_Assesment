@@ -1,4 +1,3 @@
-// components/PatientProfile.jsx
 export default function PatientProfile({ patient }) {
   return (
     <div className="profile">

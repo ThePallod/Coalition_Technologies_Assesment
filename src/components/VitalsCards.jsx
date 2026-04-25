@@ -1,4 +1,3 @@
-// components/VitalsCards.jsx
 export default function VitalsCards({ latest }) {
   return (
     <div className="vitals">

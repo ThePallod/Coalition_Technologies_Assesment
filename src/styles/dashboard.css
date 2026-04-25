@@ -1,69 +1,122 @@
 body {
   font-family: Inter, sans-serif;
   background: #f6f7fb;
+  color: #000; 
 }
 
-.layout {
-  display: grid;
-  grid-template-columns: 220px 280px 1fr 320px;
-  gap: 20px;
-  padding: 20px;
-}
 
-/* Sidebar */
-.sidebar {
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
   background: white;
-  padding: 20px;
   border-radius: 12px;
+  margin: 20px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 30px;
 }
 
 .logo {
   color: #2bb3a3;
+  font-weight: 700;
 }
 
-.sidebar nav span {
-  display: block;
-  margin: 10px 0;
-  color: #777;
+.nav span {
+  margin-right: 20px;
+  color: #000; /* ✅ black text */
+  cursor: pointer;
 }
 
-.sidebar .active {
-  color: #2bb3a3;
-  font-weight: bold;
+.nav .active {
+  background: #2bb3a3;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
 }
 
-/* Patients */
-.patients-panel {
+/* RIGHT HEADER */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.doctor-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.doctor-name {
+  font-weight: 600;
+  color: #000;
+}
+
+.doctor-role {
+  font-size: 12px;
+  color: #555;
+}
+
+.icons span {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* LAYOUT */
+.layout {
+  display: grid;
+  grid-template-columns: 280px 1fr 320px;
+  gap: 20px;
+  padding: 0 20px 20px;
+}
+
+/* PANELS */
+.patients-panel,
+.profile-panel {
   background: white;
-  padding: 16px;
   border-radius: 12px;
+  padding: 16px;
 }
 
+/* TEXT DEFAULTS */
+p, h1, h2, h3, span {
+  color: #000; /* ✅ enforce black everywhere */
+}
+
+/* PATIENT ITEM */
 .patient-item {
   display: flex;
   gap: 10px;
   padding: 10px;
   border-radius: 10px;
+  color: #000;
 }
 
 .patient-item.active {
   background: #e6f7f5;
 }
 
-/* Main */
+/* MAIN */
 .main-panel {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
+/* CARD */
 .card {
   background: #f3f0ff;
   padding: 20px;
   border-radius: 16px;
+  color: #000;
 }
 
-/* Vitals */
+/* VITALS */
 .vitals {
   display: flex;
   gap: 12px;
@@ -73,18 +126,15 @@ body {
   flex: 1;
   padding: 16px;
   border-radius: 12px;
-  color: white;
+  color: #000; /* ✅ changed from white to black */
 }
 
-.blue { background: #9cc9ff; }
-.pink { background: #ffb3c6; }
-.red { background: #ff8a8a; }
+.blue { background: #d6eaff; }
+.pink { background: #ffd6de; }
+.red { background: #ffd6d6; }
 
-/* Profile */
+/* PROFILE */
 .profile-panel {
-  background: white;
-  padding: 20px;
-  border-radius: 12px;
   text-align: center;
 }
 

@@ -1,4 +1,3 @@
-// components/PatientsList.jsx
 export default function PatientsList({ selected }) {
   return (
     <div>

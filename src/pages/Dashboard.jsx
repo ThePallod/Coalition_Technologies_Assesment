@@ -1,6 +1,5 @@
-// pages/Dashboard.jsx
 import { useEffect, useState } from "react";
-// import { getPatients } from "../../api/api";
+import Header from "../components/Header";
 import Sidebar from "../components/Sidebar";
 import PatientsList from "../components/PatientsList";
 import DiagnosisChart from "../components/DiagnosisChart";
@@ -38,8 +37,10 @@ export default function Dashboard() {
   if (!patient) return <div>Loading...</div>;
 
   return (
+    <div className="page-wrapper">
+    <Header />
     <div className="layout">
-      <Sidebar />
+      {/* <Sidebar /> */}
 
       <div className="patients-panel">
         <PatientsList selected={patient} />
@@ -53,6 +54,7 @@ export default function Dashboard() {
       <div className="profile-panel">
         <PatientProfile patient={patient} />
       </div>
+    </div>
     </div>
   );
 }
