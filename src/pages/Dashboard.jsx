@@ -1,12 +1,29 @@
 // pages/Dashboard.jsx
 import { useEffect, useState } from "react";
-import { getPatients } from "../api/api";
+// import { getPatients } from "../../api/api";
 import Sidebar from "../components/Sidebar";
 import PatientsList from "../components/PatientsList";
 import DiagnosisChart from "../components/DiagnosisChart";
 import VitalsCards from "../components/VitalsCards";
 import PatientProfile from "../components/PatientProfile";
 import "../styles/dashboard.css";
+
+const getPatients = async () => {
+  const encoded = btoa("coalition:skills-test");
+
+  const res = await fetch(
+    "https://fedskillstest.coalitiontechnologies.workers.dev",
+    {
+      headers: {
+        Authorization: `Basic ${encoded}`,
+      },
+    }
+  );
+
+  if (!res.ok) throw new Error("API failed");
+
+  return res.json();
+};
 
 export default function Dashboard() {
   const [patient, setPatient] = useState(null);
